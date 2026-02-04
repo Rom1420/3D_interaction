@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/AK.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/SampleScene 1.unity
+    guid: dcc1c926e622c8f4e94b83f2003cfe1d
+  - enabled: 1
+    path: Assets/Scenes/SecretRoom.unity
+    guid: ba9a4de6b1525ee4585433996c8c3222
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 64cfef537a5f37b4199c3277436ce111, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 26b4ce56edead3643b22b14d0ae66119, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: aaa2e1683fd769f49b7206a6265c5993, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: dcc68709134227542b25f9941c39f17d, type: 2}
+  m_UseUCBPForAssetBundles: 0
